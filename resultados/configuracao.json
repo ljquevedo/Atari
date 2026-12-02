@@ -1,0 +1,18 @@
+{
+  "ambiente": "ALE/Freeway-v5",
+  "observacao": "ram (128)",
+  "rede": "128-16-3",
+  "experimento": "todos",
+  "populacao": 20,
+  "geracoes": 30,
+  "elite": 2,
+  "seed": 0,
+  "processos": 4,
+  "visualizar": false,
+  "gif": true,
+  "explorar": false,
+  "reproduzir": null,
+  "num_elite": 2,
+  "selecao": "torneio k=3",
+  "seed_avaliacao": 42
+}

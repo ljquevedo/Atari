@@ -1,0 +1,155 @@
+Baseline: agente aleatório na partida de avaliação...
+Agente aleatório: 0 travessias
+
+=== Experimento A | taxa 1% | intensidade 0.05 ===
+[A] Geração 000 | Melhor:  23.0 | Média:   6.30 | Pior:   0.0 | UP médio: 40.8%
+[A] Geração 001 | Melhor:  24.0 | Média:  15.65 | Pior:   0.0 | UP médio: 69.9%
+[A] Geração 002 | Melhor:  25.0 | Média:  21.55 | Pior:   0.0 | UP médio: 94.2%
+[A] Geração 003 | Melhor:  25.0 | Média:  23.20 | Pior:  20.0 | UP médio: 97.2%
+[A] Geração 004 | Melhor:  27.0 | Média:  23.85 | Pior:  21.0 | UP médio: 97.0%
+[A] Geração 005 | Melhor:  27.0 | Média:  24.35 | Pior:  22.0 | UP médio: 96.9%
+[A] Geração 006 | Melhor:  27.0 | Média:  24.20 | Pior:  22.0 | UP médio: 96.9%
+[A] Geração 007 | Melhor:  27.0 | Média:  24.50 | Pior:  21.0 | UP médio: 97.0%
+[A] Geração 008 | Melhor:  27.0 | Média:  24.55 | Pior:  22.0 | UP médio: 96.9%
+[A] Geração 009 | Melhor:  27.0 | Média:  24.50 | Pior:  21.0 | UP médio: 96.8%
+[A] Geração 010 | Melhor:  27.0 | Média:  25.20 | Pior:  22.0 | UP médio: 96.6%
+[A] Geração 011 | Melhor:  27.0 | Média:  24.50 | Pior:  21.0 | UP médio: 96.6%
+[A] Geração 012 | Melhor:  27.0 | Média:  24.60 | Pior:  22.0 | UP médio: 96.8%
+[A] Geração 013 | Melhor:  27.0 | Média:  24.65 | Pior:  22.0 | UP médio: 96.7%
+[A] Geração 014 | Melhor:  27.0 | Média:  24.65 | Pior:  21.0 | UP médio: 96.7%
+[A] Geração 015 | Melhor:  27.0 | Média:  25.05 | Pior:  21.0 | UP médio: 96.6%
+[A] Geração 016 | Melhor:  27.0 | Média:  24.70 | Pior:  22.0 | UP médio: 96.7%
+[A] Geração 017 | Melhor:  27.0 | Média:  24.80 | Pior:  22.0 | UP médio: 96.7%
+[A] Geração 018 | Melhor:  27.0 | Média:  24.45 | Pior:  22.0 | UP médio: 96.8%
+[A] Geração 019 | Melhor:  27.0 | Média:  25.30 | Pior:  21.0 | UP médio: 96.5%
+[A] Geração 020 | Melhor:  27.0 | Média:  24.90 | Pior:  21.0 | UP médio: 96.5%
+[A] Geração 021 | Melhor:  27.0 | Média:  25.45 | Pior:  22.0 | UP médio: 96.5%
+[A] Geração 022 | Melhor:  27.0 | Média:  25.00 | Pior:  22.0 | UP médio: 96.5%
+[A] Geração 023 | Melhor:  27.0 | Média:  24.75 | Pior:  21.0 | UP médio: 96.5%
+[A] Geração 024 | Melhor:  27.0 | Média:  24.75 | Pior:  23.0 | UP médio: 96.6%
+[A] Geração 025 | Melhor:  27.0 | Média:  24.50 | Pior:  21.0 | UP médio: 96.8%
+[A] Geração 026 | Melhor:  27.0 | Média:  25.05 | Pior:  23.0 | UP médio: 96.5%
+[A] Geração 027 | Melhor:  27.0 | Média:  24.65 | Pior:  21.0 | UP médio: 96.6%
+[A] Geração 028 | Melhor:  27.0 | Média:  25.00 | Pior:  22.0 | UP médio: 96.5%
+[A] Geração 029 | Melhor:  27.0 | Média:  24.50 | Pior:  21.0 | UP médio: 96.7%
+[A] concluído em 164s | melhor fitness: 27.0
+[A] Em 10 partidas novas -> evoluído 23.2 | aleatório 0.0 | sempre UP 21.0
+
+GIF salvo em /home/user/final/resultados/A/melhor_agente.gif | recompensa do episódio: 27.0
+=== Experimento B | taxa 10% | intensidade 0.2 ===
+[B] Geração 000 | Melhor:  23.0 | Média:   6.30 | Pior:   0.0 | UP médio: 40.8%
+[B] Geração 001 | Melhor:  26.0 | Média:  15.40 | Pior:   0.0 | UP médio: 70.2%
+[B] Geração 002 | Melhor:  26.0 | Média:  21.95 | Pior:   0.0 | UP médio: 93.5%
+[B] Geração 003 | Melhor:  26.0 | Média:  23.25 | Pior:  21.0 | UP médio: 97.7%
+[B] Geração 004 | Melhor:  27.0 | Média:  23.40 | Pior:  21.0 | UP médio: 97.4%
+[B] Geração 005 | Melhor:  27.0 | Média:  23.60 | Pior:  20.0 | UP médio: 98.5%
+[B] Geração 006 | Melhor:  27.0 | Média:  23.60 | Pior:  20.0 | UP médio: 98.3%
+[B] Geração 007 | Melhor:  27.0 | Média:  23.00 | Pior:  20.0 | UP médio: 97.9%
+[B] Geração 008 | Melhor:  27.0 | Média:  23.75 | Pior:  18.0 | UP médio: 98.3%
+[B] Geração 009 | Melhor:  27.0 | Média:  24.35 | Pior:  22.0 | UP médio: 98.6%
+[B] Geração 010 | Melhor:  27.0 | Média:  23.60 | Pior:  21.0 | UP médio: 98.8%
+[B] Geração 011 | Melhor:  27.0 | Média:  23.50 | Pior:  21.0 | UP médio: 99.0%
+[B] Geração 012 | Melhor:  27.0 | Média:  23.55 | Pior:  20.0 | UP médio: 98.4%
+[B] Geração 013 | Melhor:  27.0 | Média:  23.85 | Pior:  20.0 | UP médio: 98.4%
+[B] Geração 014 | Melhor:  28.0 | Média:  24.60 | Pior:  21.0 | UP médio: 98.7%
+[B] Geração 015 | Melhor:  28.0 | Média:  23.70 | Pior:  20.0 | UP médio: 98.1%
+[B] Geração 016 | Melhor:  28.0 | Média:  23.35 | Pior:  19.0 | UP médio: 97.6%
+[B] Geração 017 | Melhor:  28.0 | Média:  23.65 | Pior:  20.0 | UP médio: 97.9%
+[B] Geração 018 | Melhor:  28.0 | Média:  23.40 | Pior:  20.0 | UP médio: 98.7%
+[B] Geração 019 | Melhor:  28.0 | Média:  24.15 | Pior:  19.0 | UP médio: 98.2%
+[B] Geração 020 | Melhor:  28.0 | Média:  24.15 | Pior:  20.0 | UP médio: 98.2%
+[B] Geração 021 | Melhor:  28.0 | Média:  23.35 | Pior:  19.0 | UP médio: 97.3%
+[B] Geração 022 | Melhor:  28.0 | Média:  24.00 | Pior:  22.0 | UP médio: 98.2%
+[B] Geração 023 | Melhor:  28.0 | Média:  23.65 | Pior:  21.0 | UP médio: 98.0%
+[B] Geração 024 | Melhor:  28.0 | Média:  23.60 | Pior:  20.0 | UP médio: 98.3%
+[B] Geração 025 | Melhor:  28.0 | Média:  23.25 | Pior:  21.0 | UP médio: 98.6%
+[B] Geração 026 | Melhor:  28.0 | Média:  24.10 | Pior:  20.0 | UP médio: 98.1%
+[B] Geração 027 | Melhor:  28.0 | Média:  23.80 | Pior:  20.0 | UP médio: 97.8%
+[B] Geração 028 | Melhor:  28.0 | Média:  24.10 | Pior:  21.0 | UP médio: 98.4%
+[B] Geração 029 | Melhor:  28.0 | Média:  23.50 | Pior:  20.0 | UP médio: 98.2%
+[B] concluído em 163s | melhor fitness: 28.0
+[B] Em 10 partidas novas -> evoluído 23.3 | aleatório 0.0 | sempre UP 21.0
+
+GIF salvo em /home/user/final/resultados/B/melhor_agente.gif | recompensa do episódio: 28.0
+=== Experimento C | taxa 40% | intensidade 0.5 ===
+[C] Geração 000 | Melhor:  23.0 | Média:   6.30 | Pior:   0.0 | UP médio: 40.8%
+[C] Geração 001 | Melhor:  25.0 | Média:  14.95 | Pior:   0.0 | UP médio: 69.8%
+[C] Geração 002 | Melhor:  25.0 | Média:  18.10 | Pior:   0.0 | UP médio: 82.6%
+[C] Geração 003 | Melhor:  25.0 | Média:  18.45 | Pior:   0.0 | UP médio: 83.1%
+[C] Geração 004 | Melhor:  26.0 | Média:  20.00 | Pior:   5.0 | UP médio: 88.2%
+[C] Geração 005 | Melhor:  26.0 | Média:  20.15 | Pior:   1.0 | UP médio: 90.4%
+[C] Geração 006 | Melhor:  26.0 | Média:  20.65 | Pior:  13.0 | UP médio: 90.7%
+[C] Geração 007 | Melhor:  26.0 | Média:  21.65 | Pior:  11.0 | UP médio: 91.3%
+[C] Geração 008 | Melhor:  26.0 | Média:  21.60 | Pior:  14.0 | UP médio: 96.8%
+[C] Geração 009 | Melhor:  27.0 | Média:  21.25 | Pior:  12.0 | UP médio: 95.0%
+[C] Geração 010 | Melhor:  27.0 | Média:  20.80 | Pior:   5.0 | UP médio: 92.7%
+[C] Geração 011 | Melhor:  27.0 | Média:  21.75 | Pior:  16.0 | UP médio: 96.1%
+[C] Geração 012 | Melhor:  27.0 | Média:  21.85 | Pior:  12.0 | UP médio: 92.5%
+[C] Geração 013 | Melhor:  27.0 | Média:  21.85 | Pior:  18.0 | UP médio: 94.8%
+[C] Geração 014 | Melhor:  27.0 | Média:  20.80 | Pior:   9.0 | UP médio: 89.9%
+[C] Geração 015 | Melhor:  27.0 | Média:  20.85 | Pior:   0.0 | UP médio: 92.1%
+[C] Geração 016 | Melhor:  27.0 | Média:  22.45 | Pior:  16.0 | UP médio: 94.4%
+[C] Geração 017 | Melhor:  27.0 | Média:  22.00 | Pior:  12.0 | UP médio: 93.7%
+[C] Geração 018 | Melhor:  27.0 | Média:  21.30 | Pior:   7.0 | UP médio: 89.3%
+[C] Geração 019 | Melhor:  27.0 | Média:  22.15 | Pior:  18.0 | UP médio: 96.3%
+[C] Geração 020 | Melhor:  27.0 | Média:  20.45 | Pior:   7.0 | UP médio: 92.4%
+[C] Geração 021 | Melhor:  27.0 | Média:  20.80 | Pior:   8.0 | UP médio: 91.9%
+[C] Geração 022 | Melhor:  27.0 | Média:  22.60 | Pior:  14.0 | UP médio: 97.2%
+[C] Geração 023 | Melhor:  27.0 | Média:  20.85 | Pior:   7.0 | UP médio: 94.3%
+[C] Geração 024 | Melhor:  27.0 | Média:  21.90 | Pior:  17.0 | UP médio: 93.9%
+[C] Geração 025 | Melhor:  27.0 | Média:  20.95 | Pior:  13.0 | UP médio: 89.9%
+[C] Geração 026 | Melhor:  27.0 | Média:  21.85 | Pior:  15.0 | UP médio: 91.9%
+[C] Geração 027 | Melhor:  27.0 | Média:  22.10 | Pior:  13.0 | UP médio: 92.8%
+[C] Geração 028 | Melhor:  27.0 | Média:  20.65 | Pior:   4.0 | UP médio: 91.8%
+[C] Geração 029 | Melhor:  27.0 | Média:  21.65 | Pior:  18.0 | UP médio: 96.4%
+[C] concluído em 162s | melhor fitness: 27.0
+[C] Em 10 partidas novas -> evoluído 24.7 | aleatório 0.0 | sempre UP 21.0
+
+GIF salvo em /home/user/final/resultados/C/melhor_agente.gif | recompensa do episódio: 27.0
+[
+  {
+    "experimento": "A",
+    "taxa": 0.01,
+    "intensidade": 0.05,
+    "melhor_final": 27.0,
+    "media_final": 24.5,
+    "media_ger0": 6.3,
+    "melhor_global": 27.0,
+    "geracao_melhor_atingido": 4,
+    "primeira_geracao_melhor>=10": 0,
+    "teste_evoluido_media": 23.2,
+    "teste_aleatorio_media": 0.0,
+    "teste_sempre_up_media": 21.0,
+    "baseline_aleatorio_seed42": 0.0
+  },
+  {
+    "experimento": "B",
+    "taxa": 0.1,
+    "intensidade": 0.2,
+    "melhor_final": 28.0,
+    "media_final": 23.5,
+    "media_ger0": 6.3,
+    "melhor_global": 28.0,
+    "geracao_melhor_atingido": 14,
+    "primeira_geracao_melhor>=10": 0,
+    "teste_evoluido_media": 23.3,
+    "teste_aleatorio_media": 0.0,
+    "teste_sempre_up_media": 21.0,
+    "baseline_aleatorio_seed42": 0.0
+  },
+  {
+    "experimento": "C",
+    "taxa": 0.4,
+    "intensidade": 0.5,
+    "melhor_final": 27.0,
+    "media_final": 21.65,
+    "media_ger0": 6.3,
+    "melhor_global": 27.0,
+    "geracao_melhor_atingido": 9,
+    "primeira_geracao_melhor>=10": 0,
+    "teste_evoluido_media": 24.7,
+    "teste_aleatorio_media": 0.0,
+    "teste_sempre_up_media": 21.0,
+    "baseline_aleatorio_seed42": 0.0
+  }
+]
